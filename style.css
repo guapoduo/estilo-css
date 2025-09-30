@@ -1,0 +1,52 @@
+/* Estilos gerais da página */
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Estilos para os cards */
+.card {
+    background-color: white;
+    width: 300px;
+    /* Adicionando padding para dar espaço interno */
+    padding: 20px;
+    /* Adicionando margin para dar espaço externo entre os cards */
+    margin: 10px;
+    border: 8px;
+}
+
+/* Card 1: Cores */
+.card-1 {
+    background-color: #e6f7ff;
+    color: #004d66;
+    border: 2px solid #0099cc;
+}
+
+/* Card 2: Borda e Cursor */
+.card-2 {
+    border: 3px #ff5733;
+    /* Altera o cursor para uma mãozinha ao passar o mouse */
+    cursor: pointer;
+}
+
+/* Card 3: Fontes */
+.card-3 {
+    background-color: #fffacd;
+    /* Mudando a família e o tamanho da fonte */
+    font-family: 'Times New Roman', serif;
+    font-size: 18px;
+}
